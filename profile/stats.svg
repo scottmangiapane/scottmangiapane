@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Scott Mangiapane&#39;s GitHub Stats, Rank: B</title>
-        <desc id="descId">Total Stars Earned: 63, Total Commits  (last year) : 546</desc>
+        <desc id="descId">Total Stars Earned: 63, Total Commits  (last year) : 580</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 135.79023172754026;
+        stroke-dashoffset: 134.96096503481172;
       }
     }
   
@@ -176,7 +176,7 @@
         x="204.01"
         y="12.5"
         data-testid="commits"
-      >546</text>
+      >580</text>
     </g>
   </g>
     </svg>
